@@ -1,0 +1,126 @@
+/* General Layout */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+/* Card Styling */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #444;
+}
+
+/* Inputs */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #5a8dee;
+  box-shadow: 0 0 5px rgba(90, 141, 238, 0.5);
+}
+
+/* Buttons */
+button {
+  background: #5a8dee;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #4473d4;
+}
+
+.analyze-btn {
+  width: 100%;
+  font-size: 17px;
+  margin-top: 30px;
+}
+
+/* Results Section */
+.output {
+  margin-top: 30px;
+}
+
+.task-box {
+  background: #ffffff;
+  padding: 15px;
+  border-left: 6px solid #5a8dee;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.task-box h4 {
+  margin: 0 0 10px;
+}
+
+/* Score-based color coding */
+.task-box[data-score="high"] {
+  border-left-color: #e74c3c;
+  background: #fdecea;
+}
+
+.task-box[data-score="medium"] {
+  border-left-color: #f1c40f;
+  background: #fef8e7;
+}
+
+.task-box[data-score="low"] {
+  border-left-color: #2ecc71;
+  background: #eafaf1;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .app-container {
+    padding: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Task Analyzer</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<h2>Smart Task Analyzer</h2>
+
+<div class="container">
+    <h3>Add Task</h3>
+    <input id="title" placeholder="Title" />
+    <input id="due" type="date" />
+    <input id="hrs" type="number" placeholder="Estimated Hours" />
+    <input id="imp" type="number" placeholder="Importance (1-10)" />
+    <input id="deps" placeholder="Dependencies (comma-separated)" />
+
+    <button onclick="addTask()">Add Task</button>
+
+    <hr>
+
+    <h3>Bulk JSON Input</h3>
+    <textarea id="bulk" placeholder="Paste JSON here"></textarea>
+
+    <button onclick="analyze()">Analyze Tasks</button>
+
+    <h3>Output</h3>
+    <div id="output"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
